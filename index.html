@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varun Patil | Software Engineer — Backend &amp; AI</title>
+<meta name="description" content="Varun Patil — Software Engineer at Rakuten. Java, Spring Boot, Kafka microservices serving 10M+ users, and Generative AI / LLM systems (LangGraph, RAG).">
+<meta property="og:title" content="Varun Patil | Software Engineer — Backend & AI">
+<meta property="og:description" content="Java · Spring Boot · Kafka · LangGraph · RAG. Building scalable backends and intelligent AI systems at Rakuten.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%234776e6'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EVP%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1020; --bg2:#10172b; --card:#141c33; --line:#222c4a; --text:#e8ecf8; --muted:#9aa6c4;
+  --a:#4f8cff; --b:#8b5cf6; --c:#22d3ee; --ok:#34d399;
+  --grad:linear-gradient(135deg,#4f8cff,#8b5cf6 60%,#22d3ee);
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:92px 0;position:relative}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.02em;margin-bottom:10px}
+.eyebrow{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--c);letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;display:block}
+.lead{color:var(--muted);max-width:660px;margin-bottom:40px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glow{position:absolute;border-radius:50%;filter:blur(110px);opacity:.35;pointer-events:none;z-index:0}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,16,32,.72);border-bottom:1px solid rgba(255,255,255,.05)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.15rem}
+.logo span{color:var(--a)}
+.links{display:flex;gap:26px;font-size:.92rem;color:var(--muted)}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;transition:.2s;border:1px solid var(--line);cursor:pointer;background:transparent;color:var(--text);font-family:inherit}
+.btn.primary{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 30px rgba(79,140,255,.35)}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.primary:hover{box-shadow:0 12px 36px rgba(139,92,246,.45)}
+.nav-cta{padding:8px 16px;font-size:.85rem}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;overflow:hidden;position:relative}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);background:rgba(20,28,51,.7);margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.6rem);line-height:1.05;letter-spacing:-.035em;margin-bottom:14px}
+.role{font:500 clamp(1.05rem,2.2vw,1.4rem)/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--c);min-height:2.1em}
+.role .cur{display:inline-block;width:2px;height:1.1em;background:var(--c);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.sum{color:var(--muted);max-width:600px;margin:18px 0 30px;font-size:1.05rem}
+.hero p.sum b{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;font-size:.86rem;color:var(--muted);background:var(--card);transition:.2s}
+.chip:hover{color:#fff;border-color:var(--a);transform:translateY(-2px)}
+.chip svg{width:16px;height:16px;fill:currentColor}
+.avatar{position:relative;justify-self:center;width:min(320px,70vw);aspect-ratio:1}
+.avatar .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#4f8cff,#8b5cf6,#22d3ee,#4f8cff);animation:spin 9s linear infinite;filter:blur(1px)}
+.avatar .core{position:absolute;inset:6px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#1d2a52,#0b1020 70%);display:grid;place-items:center}
+.avatar .core span{font-size:clamp(4rem,10vw,6rem);font-weight:800;letter-spacing:-.05em}
+.float{position:absolute;padding:8px 14px;border-radius:12px;background:rgba(20,28,51,.92);border:1px solid var(--line);font:600 .78rem ui-monospace,Menlo,monospace;color:var(--text);box-shadow:0 10px 30px rgba(0,0,0,.4);animation:bob 5s ease-in-out infinite}
+.float.f1{top:6%;right:-6%}.float.f2{bottom:14%;left:-10%;animation-delay:-2s}.float.f3{bottom:-2%;right:6%;animation-delay:-3.4s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* role switch */
+.switch{display:inline-flex;padding:5px;border:1px solid var(--line);border-radius:14px;background:var(--card);gap:4px;margin-bottom:34px;flex-wrap:wrap}
+.switch button{border:0;background:transparent;color:var(--muted);padding:10px 18px;border-radius:10px;font-weight:600;font-size:.9rem;font-family:inherit;cursor:pointer;transition:.2s}
+.switch button.on{background:var(--grad);color:#fff;box-shadow:0 6px 20px rgba(79,140,255,.35)}
+.dim{opacity:.22;filter:saturate(.3)}
+.dim:hover{opacity:.7}
+[data-role]{transition:opacity .35s,filter .35s,transform .25s,border-color .25s,box-shadow .25s}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{padding:26px 22px;border-radius:var(--r);background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);text-align:center}
+.stat b{display:block;font-size:2.4rem;letter-spacing:-.03em;line-height:1.1}
+.stat span{color:var(--muted);font-size:.88rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.about-grid p{color:var(--muted);margin-bottom:16px}
+.about-grid p b{color:var(--text)}
+.facts{display:grid;gap:12px}
+.fact{display:flex;gap:14px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.fact i{font-style:normal;font-size:1.4rem}
+.fact small{display:block;color:var(--muted);font-size:.8rem}
+.fact strong{font-size:.97rem}
+
+/* timeline */
+.tl{position:relative;padding-left:32px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:38px;padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.job::before{content:"";position:absolute;left:-41px;top:32px;width:16px;height:16px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 5px var(--bg2)}
+.job h3{font-size:1.2rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--muted);font-size:.88rem;margin:4px 0 14px}
+.meta .now{color:var(--ok);font-weight:600}
+.job ul{list-style:none;display:grid;gap:11px}
+.job li{padding-left:22px;position:relative;color:#c9d2ea}
+.job li::before{content:"▹";position:absolute;left:0;color:var(--a)}
+.job li b{color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{padding:4px 11px;border-radius:8px;background:rgba(79,140,255,.1);border:1px solid rgba(79,140,255,.25);color:#b7ccff;font:500 .76rem ui-monospace,Menlo,monospace}
+.tag.ai{background:rgba(139,92,246,.1);border-color:rgba(139,92,246,.3);color:#d3c2ff}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.proj{padding:28px;border-radius:var(--r);background:linear-gradient(165deg,var(--card),var(--bg2));border:1px solid var(--line);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.proj:hover{transform:translateY(-5px);border-color:var(--a);box-shadow:0 18px 50px rgba(79,140,255,.15)}
+.proj .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.proj .ico{width:44px;height:44px;display:grid;place-items:center;font-size:1.4rem;border-radius:12px;background:rgba(79,140,255,.12)}
+.pill{font-size:.72rem;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.pill.live{color:var(--ok);border-color:rgba(52,211,153,.35)}
+.proj h3{font-size:1.15rem;margin-bottom:8px}
+.proj p{color:var(--muted);font-size:.94rem;margin-bottom:14px}
+.proj ul{list-style:none;display:grid;gap:7px;margin-bottom:16px;font-size:.9rem;color:#c3cde6}
+.proj li{padding-left:18px;position:relative}
+.proj li::before{content:"•";position:absolute;left:2px;color:var(--c)}
+.proj .tags{margin-top:auto}
+.proj .go{margin-top:18px;font-weight:600;font-size:.9rem;color:var(--a)}
+.proj .go:hover{color:var(--c)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sk{padding:24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.sk h3{font-size:.95rem;margin-bottom:14px}
+.sk .tags{margin-top:0}
+.sk .tag{transition:.2s}
+.sk .tag:hover{transform:translateY(-2px);background:rgba(79,140,255,.22)}
+
+/* edu */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.box h3{margin-bottom:6px}
+.box p,.box li{color:var(--muted);font-size:.93rem}
+.box ul{list-style:none;display:grid;gap:10px;margin-top:10px}
+.box li::before{content:"🏅 "}
+
+/* contact */
+.contact{text-align:center}
+.cbox{padding:60px 28px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(circle at 50% 0%,rgba(79,140,255,.22),transparent 60%),var(--card)}
+.cbox h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+.cbox p{color:var(--muted);max-width:520px;margin:12px auto 28px}
+.cbox .cta{justify-content:center;margin:0}
+footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+@media (max-width:900px){
+  .links{display:none}
+  .hero .wrap,.about-grid,.two{grid-template-columns:1fr}
+  .avatar{order:-1;width:200px}
+  .float{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid,.skills{grid-template-columns:1fr}
+  section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">varun<span>.</span>patil</a>
+    <div class="links">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn primary nav-cta" href="#contact">Hire me</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow" style="width:520px;height:520px;background:#4f8cff;top:-120px;left:-160px"></div>
+  <div class="glow" style="width:460px;height:460px;background:#8b5cf6;bottom:-160px;right:-120px"></div>
+  <div class="wrap">
+    <div>
+      <div class="badge"><span class="dot"></span> Software Engineer @ Rakuten · Bengaluru, India</div>
+      <h1>Hi, I'm <span class="grad">Varun Patil</span></h1>
+      <div class="role" aria-live="polite"><span id="typed"></span><span class="cur"></span></div>
+      <p class="sum">I build <b>high-volume backend systems</b> in Java &amp; Spring Boot serving <b>10M+ users</b>, and I'm now engineering <b>LLM-powered, multi-agent AI systems</b> with hybrid RAG. One engineer who ships both the platform and the intelligence on top of it.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View my work →</a>
+        <a class="btn" href="mailto:varunpes34@gmail.com">✉ Get in touch</a>
+      </div>
+      <div class="socials">
+        <a class="chip" href="https://github.com/Chillman-7" target="_blank" rel="noopener"><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+        <a class="chip" href="https://leetcode.com/u/Patilzzz6/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 2 4.6 11.1a3.7 3.7 0 0 0 0 5.2l3.2 3.2a3.7 3.7 0 0 0 5.2 0l2.4-2.4-1.5-1.5-2.4 2.4a1.6 1.6 0 0 1-2.2 0l-3.2-3.2a1.6 1.6 0 0 1 0-2.2l8.9-9.1zm2.5 12.6h5.5v-2.1H16z"/></svg>LeetCode · 650+ solved</a>
+        <a class="chip" href="https://www.linkedin.com/in/varun-patil-7b5694284/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <div class="avatar" aria-hidden="true">
+      <div class="ring"></div><div class="core"><span class="grad">VP</span></div>
+      <div class="float f1">Spring Boot ☕</div><div class="float f2">LangGraph 🤖</div><div class="float f3">Kafka ⚡</div>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:30px">
+  <div class="wrap">
+    <div class="stats rv">
+      <div class="stat"><b class="grad">10M+</b><span>users on the platform I build for</span></div>
+      <div class="stat"><b class="grad">−30%</b><span>query latency (JPA &amp; SQL tuning)</span></div>
+      <div class="stat"><b class="grad">−25%</b><span>API response time</span></div>
+      <div class="stat"><b class="grad">650+</b><span>LeetCode problems · 1550+ rating</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">// about</span>
+    <h2>Backend depth. <span class="grad">AI ambition.</span></h2>
+    <p class="lead">Software Engineer with production experience in distributed order-management systems, now building Generative AI applications on top of the same engineering foundations.</p>
+    <div class="about-grid rv">
+      <div>
+        <p>At <b>Rakuten India</b> I work on the <b>telecom B2C (Project Mirai)</b> order-management platform as a Spring Boot developer, shipping REST APIs, Kafka-driven events and tuned SQL for a system that serves <b>10M+ users</b>. I debug real production incidents, so I care about reliability, observability and clean failure handling.</p>
+        <p>On the AI side I'm building a <b>multi-agent Root Cause Analysis platform</b> with <b>LangGraph, Claude 3.5 Sonnet and FastAPI</b>, backed by <b>hybrid RAG</b> (Qdrant + OpenSearch BM25, RRF fusion, BGE cross-encoder re-ranking), evaluated with <b>Ragas</b>, with PII redaction, guardrails and human-in-the-loop approvals.</p>
+        <p>I'm looking for <b>Backend / Platform</b> and <b>AI / LLM Engineering</b> roles where solid engineering and applied GenAI meet.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><i>🎓</i><div><small>Education</small><strong>B.E. Computer Science · RNS Institute of Technology</strong></div></div>
+        <div class="fact"><i>📍</i><div><small>Location</small><strong>Bengaluru, India</strong></div></div>
+        <div class="fact"><i>🏆</i><div><small>Problem solving</small><strong>LeetCode contest rating 1550+</strong></div></div>
+        <div class="fact"><i>🎯</i><div><small>Open to</small><strong>Backend · AI / LLM Engineering</strong></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--bg2)">
+  <div class="wrap">
+    <span class="eyebrow">// experience</span>
+    <h2>Where I've been building</h2>
+    <p class="lead">Rakuten India: from intern shipping internal tools to engineer on a 10M-user order platform.</p>
+    <div class="tl">
+      <div class="job rv">
+        <h3>Software Engineer — Backend / AI Engineering</h3>
+        <div class="meta"><span>Rakuten India Pvt. Ltd. · Bengaluru</span><span class="now">● Jul 2026 – Present</span></div>
+        <ul>
+          <li data-role="backend"><b>REST APIs across 4+ Order Management microservices</b> (Java, Spring Boot) for a platform serving <b>10M+ users</b>, improving API response times by <b>25%</b>.</li>
+          <li data-role="backend"><b>Event-driven order status updates</b> and payload publishing with <b>Apache Kafka</b>, enabling real-time downstream fulfillment across distributed services.</li>
+          <li data-role="backend">Optimized <b>Spring Data JPA &amp; SQL</b> for order history, details and updates, cutting query latency by <b>30%</b>.</li>
+          <li data-role="backend">Resolved <b>35+ production fallout / API exception tickets</b> through log analysis and debugging, reducing recurring errors by <b>20%</b>.</li>
+          <li data-role="ai">Building a <b>multi-agent Root Cause Analysis platform</b> for enterprise telecom trouble tickets with <b>LangGraph, Claude 3.5 Sonnet &amp; FastAPI</b> to automate first-pass RCA reports and cut incident resolution time.</li>
+          <li data-role="ai">Developing a <b>hybrid RAG pipeline</b>: Qdrant (dense) + OpenSearch (BM25) fused with <b>Reciprocal Rank Fusion</b> and <b>BGE cross-encoder re-ranking</b>, evaluated with <b>Ragas</b> on a curated incident benchmark.</li>
+          <li data-role="ai"><b>Drain3</b> log parsing + <b>Microsoft Presidio</b> PII redaction to condense stack traces and reduce LLM token usage; cyclic LangGraph workflow with Triage, 5-Why and Critic/Guardrail agents, Pydantic validation and <b>Slack Bolt</b> human-in-the-loop approvals.</li>
+        </ul>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">JPA</span><span class="tag ai">LangGraph</span><span class="tag ai">Claude</span><span class="tag ai">Qdrant</span><span class="tag ai">OpenSearch</span><span class="tag ai">Ragas</span></div>
+      </div>
+      <div class="job rv">
+        <h3>Software Engineer Intern</h3>
+        <div class="meta"><span>Rakuten India Pvt. Ltd. · Bengaluru</span><span>Jan 2026 – Jul 2026</span></div>
+        <ul>
+          <li data-role="backend ai"><b>BillAgent</b> (FastAPI + ReactJS): processed payment-transfer CSV uploads and updated Couchbase billing documents, reducing turnaround time by <b>50%</b>.</li>
+          <li data-role="backend"><b>Order Management Dashboard</b> (Spring Boot + ReactJS) with REST APIs and UI views tracking <b>100+ order statuses</b>.</li>
+          <li data-role="ai">Built an <b>AI-powered root-cause analysis workflow</b> (RAG + LLMs) over error logs and Couchbase records for incident diagnosis.</li>
+        </ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">ReactJS</span><span class="tag">Couchbase</span><span class="tag">Spring Boot</span><span class="tag ai">RAG</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <span class="eyebrow">// projects</span>
+    <h2>Selected work</h2>
+    <p class="lead">Production systems and AI builds. Use the switch to see what matters for the role you're hiring for.</p>
+    <div class="switch" id="switch" role="group" aria-label="Filter by role">
+      <button class="on" data-f="all">Everything</button>
+      <button data-f="backend">Backend Engineer</button>
+      <button data-f="ai">AI Engineer</button>
+    </div>
+    <div class="grid">
+      <article class="proj rv" data-role="backend">
+        <div class="top"><div class="ico">📡</div><span class="pill live">Production · Rakuten</span></div>
+        <h3>Telecom B2C Order Management — Project Mirai</h3>
+        <p>Order-management microservices behind a platform supporting 10M+ users.</p>
+        <ul><li>REST APIs across 4+ microservices, API latency −25%</li><li>Kafka event-driven order status and payload publishing</li><li>JPA/SQL tuning, query latency −30%</li><li>35+ production tickets resolved, recurring errors −20%</li></ul>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">SQL</span><span class="tag">Microservices</span></div>
+      </article>
+      <article class="proj rv" data-role="ai">
+        <div class="top"><div class="ico">🧠</div><span class="pill live">In progress · Rakuten</span></div>
+        <h3>Multi-Agent Root Cause Analysis Platform</h3>
+        <p>Automates first-pass RCA reports for enterprise telecom trouble tickets.</p>
+        <ul><li>Cyclic LangGraph workflow: Triage, 5-Why, Critic/Guardrail agents</li><li>Hybrid RAG: Qdrant + OpenSearch BM25, RRF, BGE re-ranking</li><li>Ragas evaluation on a curated incident benchmark</li><li>Drain3 log parsing, Presidio PII redaction, Slack human-in-the-loop</li></ul>
+        <div class="tags"><span class="tag ai">LangGraph</span><span class="tag ai">Claude 3.5</span><span class="tag ai">FastAPI</span><span class="tag ai">Qdrant</span><span class="tag ai">Ragas</span></div>
+      </article>
+      <article class="proj rv" data-role="ai">
+        <div class="top"><div class="ico">🏷️</div><span class="pill">Contributor</span></div>
+        <h3>Product Attribute Extraction System</h3>
+        <p>Transformer-based NLP that extracts brand, size, color and material from product listings for catalog enrichment and search.</p>
+        <ul><li>Model inference and prediction post-processing pipelines</li><li>Outputs exposed through REST APIs</li><li>Open-source reference implementation of the approach (joint BERT span extraction)</li></ul>
+        <div class="tags"><span class="tag ai">PyTorch</span><span class="tag ai">Transformers</span><span class="tag ai">NLP / NER</span></div>
+        <a class="go" href="https://github.com/Chillman-7/product-attribute-extraction" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="proj rv" data-role="ai">
+        <div class="top"><div class="ico">💬</div><span class="pill live">Deployed on AWS</span></div>
+        <h3>DocuChat — RAG Document Q&amp;A</h3>
+        <p>Chat with your documents using source-grounded answers.</p>
+        <ul><li>Document chunking, embeddings and semantic vector retrieval</li><li>Conversational memory for natural follow-up questions</li><li>LangChain + Pinecone + LLMs, deployed on AWS</li></ul>
+        <div class="tags"><span class="tag ai">LangChain</span><span class="tag ai">Pinecone</span><span class="tag ai">LLMs</span><span class="tag">AWS</span></div>
+      </article>
+      <article class="proj rv" data-role="backend ai">
+        <div class="top"><div class="ico">🤖</div><span class="pill">Internal tool</span></div>
+        <h3>BillAgent — Billing Automation</h3>
+        <p>Automates repetitive Couchbase billing-document updates for the billing team.</p>
+        <ul><li>Processes payment-transfer CSV uploads</li><li>Updates Couchbase documents automatically</li><li>Turnaround time reduced by 50%</li></ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">ReactJS</span><span class="tag">Couchbase</span></div>
+      </article>
+      <article class="proj rv" data-role="backend">
+        <div class="top"><div class="ico">🏢</div><span class="pill">Rakuten</span></div>
+        <h3>Order Management Dashboard</h3>
+        <p>Operational visibility across large-scale order workflows.</p>
+        <ul><li>REST APIs and UI views for order lifecycle tracking</li><li>Tracks 100+ order statuses</li></ul>
+        <div class="tags"><span class="tag">Spring Boot</span><span class="tag">ReactJS</span><span class="tag">REST</span></div>
+      </article>
+      <article class="proj rv" data-role="backend">
+        <div class="top"><div class="ico">🎓</div><span class="pill">Full-stack</span></div>
+        <h3>StudyNotion — MERN EdTech Platform</h3>
+        <p>Learning platform with course enrollment and progress tracking.</p>
+        <ul><li>JWT authentication, role-based authorization, OTP verification</li><li>Razorpay payments and Cloudinary media storage</li></ul>
+        <div class="tags"><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node.js</span></div>
+      </article>
+      <article class="proj rv" data-role="backend">
+        <div class="top"><div class="ico">💼</div><span class="pill">Full-stack</span></div>
+        <h3>Job Portal — Java Full-Stack</h3>
+        <p>Role-based workflows for three user groups.</p>
+        <ul><li>Job seekers, employers and administrators</li><li>REST APIs on Spring Boot with MySQL, ReactJS frontend</li></ul>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">ReactJS</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:var(--bg2)">
+  <div class="wrap">
+    <span class="eyebrow">// skills</span>
+    <h2>Tech stack</h2>
+    <p class="lead">Production backend tooling alongside a modern GenAI toolkit.</p>
+    <div class="skills rv">
+      <div class="sk" data-role="backend"><h3>☕ Languages &amp; Backend</h3><div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">C++</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Event-Driven</span></div></div>
+      <div class="sk" data-role="ai"><h3>🤖 GenAI &amp; Agents</h3><div class="tags"><span class="tag ai">LLMs</span><span class="tag ai">LangGraph</span><span class="tag ai">LangChain</span><span class="tag ai">RAG</span><span class="tag ai">Claude 3.5 Sonnet</span><span class="tag ai">Multi-Agent Systems</span><span class="tag ai">Prompt Engineering</span><span class="tag ai">Guardrails</span><span class="tag ai">Pydantic</span><span class="tag ai">Human-in-the-Loop</span></div></div>
+      <div class="sk" data-role="ai"><h3>🔎 Search &amp; Vector DBs</h3><div class="tags"><span class="tag ai">Pinecone</span><span class="tag ai">Qdrant</span><span class="tag ai">OpenSearch</span><span class="tag ai">Elasticsearch</span><span class="tag ai">Hybrid Search</span><span class="tag ai">BM25</span><span class="tag ai">RRF</span><span class="tag ai">BGE Re-Ranking</span><span class="tag ai">Embeddings</span></div></div>
+      <div class="sk" data-role="ai"><h3>🧬 NLP &amp; Evaluation</h3><div class="tags"><span class="tag ai">Transformer NLP</span><span class="tag ai">Attribute Extraction (NER)</span><span class="tag ai">Ragas</span><span class="tag ai">Drain3</span><span class="tag ai">Presidio (PII)</span><span class="tag ai">PyTorch</span></div></div>
+      <div class="sk" data-role="backend"><h3>🗄️ Data &amp; Messaging</h3><div class="tags"><span class="tag">Apache Kafka</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Couchbase</span><span class="tag">Redis</span><span class="tag">SQL Optimization</span></div></div>
+      <div class="sk" data-role="backend ai"><h3>☁️ Cloud, DevOps &amp; Tools</h3><div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">CI/CD</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span><span class="tag">Slack Bolt SDK</span><span class="tag">ReactJS</span><span class="tag">Node.js</span><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <span class="eyebrow">// education &amp; achievements</span>
+    <h2>Foundations</h2>
+    <p class="lead">Computer science fundamentals and continuous learning.</p>
+    <div class="two rv">
+      <div class="box"><h3>B.E. Computer Science &amp; Engineering</h3><p>RNS Institute of Technology · 2022 – 2026</p><p style="margin-top:10px"><b style="color:var(--text)">CGPA 8.5 / 10</b></p></div>
+      <div class="box"><h3>Certifications &amp; Achievements</h3><ul><li>Agentic AI Engineering Course (2026)</li><li>LangChain Mastery: Build AI-Powered LLM Applications (2025)</li><li>MERN Stack Web Development (2025)</li><li>LeetCode: rating 1550+, 650+ problems solved</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="cbox rv">
+      <span class="eyebrow">// contact</span>
+      <h2>Let's build something <span class="grad">reliable &amp; intelligent</span></h2>
+      <p>Open to Backend and AI / LLM Engineering roles. The fastest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:varunpes34@gmail.com">✉ varunpes34@gmail.com</a>
+        <a class="btn" href="https://github.com/Chillman-7" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://leetcode.com/u/Patilzzz6/" target="_blank" rel="noopener">LeetCode</a>
+        <a class="btn" href="https://www.linkedin.com/in/varun-patil-7b5694284/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Varun Patil · Backend &amp; AI Engineer · Bengaluru, India</footer>
+
+<script>
+(function(){
+  var phrases=["Backend Engineer · Java · Spring Boot · Kafka","AI Engineer · LLMs · RAG · LangGraph","Building scalable & intelligent systems"];
+  var el=document.getElementById('typed'),p=0,c=0,del=false;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=phrases[0];return}
+  (function tick(){
+    var s=phrases[p];
+    el.textContent=s.slice(0,c);
+    if(!del&&c<s.length){c++;setTimeout(tick,55)}
+    else if(!del){del=true;setTimeout(tick,1500)}
+    else if(c>0){c--;setTimeout(tick,28)}
+    else{del=false;p=(p+1)%phrases.length;setTimeout(tick,300)}
+  })();
+})();
+(function(){
+  var btns=document.querySelectorAll('#switch button');
+  function apply(f){
+    btns.forEach(function(b){b.classList.toggle('on',b.dataset.f===f)});
+    document.querySelectorAll('[data-role]').forEach(function(n){
+      var roles=n.dataset.role.split(' ');
+      n.classList.toggle('dim',f!=='all'&&roles.indexOf(f)<0);
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f)})});
+})();
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
